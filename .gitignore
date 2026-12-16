@@ -1,3 +1,11 @@
-.ipybnb_checkpoints/
-listings.csv
-listings_clean.csv
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.tmp
+.DS_Store
+data/*.csv
+data/.gitkeep
