@@ -11,3 +11,4 @@ env/
 .DS_Store
 data/*.csv
 data/.gitkeep
+data/.ipynb_checkpoints/listings-checkpoint.csv
