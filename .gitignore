@@ -1,4 +1,6 @@
-.ipynb_checkpoints/*
+.ipynb_checkpoints/
+data/.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
 __pycache__/
 *.py[cod]
 *$py.class
