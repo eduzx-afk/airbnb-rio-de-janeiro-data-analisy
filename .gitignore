@@ -10,4 +10,3 @@ env/
 *.tmp
 .DS_Store
 data/*.csv
-data/.gitkeep
